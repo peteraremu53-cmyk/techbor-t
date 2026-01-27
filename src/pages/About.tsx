@@ -21,7 +21,7 @@ const values = [
   {
     icon: Users,
     title: "Partnership Over Transactions",
-    description: "We become an extension of your team, invested in your long-term success — not just the current project.",
+    description: "We become an extension of your team, invested in your long-term success, not just the current project.",
   },
   {
     icon: Award,
@@ -73,7 +73,7 @@ const About = () => {
               className="text-lg text-neutral-200 leading-relaxed"
             >
               We're not an IT support company. We're not a development shop. 
-              We're your strategic technology partner — focused on outcomes, 
+              We're your strategic technology partner, focused on outcomes, 
               not hours billed.
             </motion.p>
           </div>

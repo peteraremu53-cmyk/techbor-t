@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    quote: "Techbor transformed our approach to technology. They didn't just build us a system — they helped us rethink how technology could drive our business forward.",
+    quote: "Techbor transformed our approach to technology. They didn't just build us a system, they helped us rethink how technology could drive our business forward.",
     author: "Sarah Mitchell",
     role: "Managing Director",
     company: "Sterling Financial Services",
