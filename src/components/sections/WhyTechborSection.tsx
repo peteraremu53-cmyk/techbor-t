@@ -9,7 +9,7 @@ const differentiators = [{
 }, {
   icon: Users,
   title: "Partnership Model",
-  description: "We don't just deliver projects — we become an extension of your team, invested in your long-term success."
+  description: "We don't just deliver projects. We become an extension of your team, invested in your long-term success."
 }, {
   icon: Award,
   title: "Knowledge Transfer",

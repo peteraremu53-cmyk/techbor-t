@@ -121,7 +121,7 @@ const Contact = () => {
               className="text-lg text-neutral-200 leading-relaxed"
             >
               Whether you're exploring options, facing a specific challenge, 
-              or ready to start a project — we're here to help. No sales pitch, 
+              or ready to start a project, we're here to help. No sales pitch, 
               just a genuine conversation about your needs.
             </motion.p>
           </div>

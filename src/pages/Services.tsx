@@ -101,7 +101,7 @@ const Services = () => {
               className="text-lg text-neutral-200 leading-relaxed"
             >
               Unlike fragmented IT vendors, we deliver consulting, development, 
-              training, and resourcing as one integrated partnership — ensuring 
+              training, and resourcing as one integrated partnership, ensuring 
               continuity, accountability, and real results.
             </motion.p>
           </div>
@@ -150,7 +150,7 @@ const Services = () => {
                 className="text-neutral-gray mb-8 leading-relaxed"
               >
                 We believe there's a better way. Our integrated model means 
-                one team understands your entire journey — from strategy through 
+                one team understands your entire journey, from strategy through 
                 execution to ongoing support.
               </motion.p>
               <motion.div
