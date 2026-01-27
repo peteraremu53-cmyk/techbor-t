@@ -54,7 +54,7 @@ export function HeroSection() {
           duration: 0.6,
           delay: 0.2
         }} className="text-lg md:text-xl text-neutral-200 mb-8 leading-relaxed max-w-2xl">
-            We help UK businesses plan, build, deploy, and scale technology through strategic consulting, digital delivery, and professional training, all as one integrated partnership.
+            We help businesses plan, build, deploy, and scale technology through strategic consulting, digital delivery, and professional training, all as one integrated partnership.
           </motion.p>
 
           <motion.div initial={{
