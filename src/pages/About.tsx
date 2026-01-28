@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
-import { CTASection } from "@/components/sections";
+import { CTASection, TeamSection } from "@/components/sections";
 import { Target, Users, Award, Lightbulb, ArrowRight, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
 const values = [{
@@ -264,6 +264,8 @@ const About = () => {
           </div>
         </div>
       </section>
+
+      <TeamSection />
 
       <CTASection title="Ready to Partner with Us?" description="We'd love to learn about your business and discuss how we can help you achieve your technology goals." />
     </Layout>;
