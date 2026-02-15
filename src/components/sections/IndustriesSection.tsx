@@ -2,12 +2,12 @@ import { Building2, Briefcase, Heart, ShoppingBag, Landmark, Factory } from "luc
 import { motion } from "framer-motion";
 
 const industries = [
-  { icon: Building2, name: "Professional Services" },
-  { icon: Briefcase, name: "Financial Services" },
+  { icon: Briefcase, name: "Professional Services" },
+  { icon: ShoppingBag, name: "Retail" },
   { icon: Heart, name: "Healthcare" },
-  { icon: ShoppingBag, name: "Retail & E-commerce" },
-  { icon: Landmark, name: "Public Sector" },
-  { icon: Factory, name: "Manufacturing" },
+  { icon: Landmark, name: "Finance" },
+  { icon: Building2, name: "Education" },
+  { icon: Factory, name: "Technology Startups" },
 ];
 
 export function IndustriesSection() {
@@ -32,7 +32,7 @@ export function IndustriesSection() {
               transition={{ delay: 0.1 }}
               className="text-3xl md:text-4xl lg:text-display-sm font-bold text-navy mb-6"
             >
-              Deep Expertise Across Sectors
+              Industries We Support
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -41,9 +41,7 @@ export function IndustriesSection() {
               transition={{ delay: 0.2 }}
               className="text-lg text-neutral-gray mb-6 leading-relaxed"
             >
-              We've partnered with businesses across diverse industries, understanding 
-              the unique challenges and regulatory requirements each sector faces. 
-              Our consultants bring not just technical expertise, but genuine industry knowledge.
+              We work with businesses across sectors including professional services, retail, healthcare, finance, education, and technology startups. Our consultancy approach means we adapt to your industry and context, not the other way around.
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -52,9 +50,7 @@ export function IndustriesSection() {
               transition={{ delay: 0.3 }}
               className="text-neutral-gray leading-relaxed"
             >
-              Whether you're navigating digital transformation in financial services, 
-              improving patient outcomes in healthcare, or scaling operations in retail — 
-              we understand your context.
+              From small enterprises scaling up to established companies modernising operations, we bring the right expertise at the right time.
             </motion.p>
           </div>
 

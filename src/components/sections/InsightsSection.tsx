@@ -42,7 +42,7 @@ export function InsightsSection() {
               viewport={{ once: true }}
               className="text-tech-blue font-medium text-sm uppercase tracking-wider mb-4 block"
             >
-              Insights & Perspectives
+              Latest Insights
             </motion.span>
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
@@ -51,7 +51,7 @@ export function InsightsSection() {
               transition={{ delay: 0.1 }}
               className="text-3xl md:text-4xl lg:text-display-sm font-bold text-navy"
             >
-              Thought Leadership
+              Insights
             </motion.h2>
           </div>
           <motion.div

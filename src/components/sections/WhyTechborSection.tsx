@@ -4,20 +4,20 @@ import { Target, Users, Award, Zap, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 const differentiators = [{
   icon: Target,
-  title: "Strategy First",
-  description: "We understand your business before recommending any technology. No solutions in search of problems."
+  title: "Outcome-Focused",
+  description: "We measure success by the results you achieve, not the tools we deploy."
 }, {
   icon: Users,
-  title: "Partnership Model",
-  description: "We don't just deliver projects. We become an extension of your team, invested in your long-term success."
+  title: "Partnership-Driven",
+  description: "We work with you, not for you. Collaborative, transparent, and invested in your success."
 }, {
   icon: Award,
-  title: "Knowledge Transfer",
-  description: "We build your team's capabilities, ensuring you're never dependent on us for basic operations."
+  title: "Practical Expertise",
+  description: "No jargon, no complexity for its own sake. Clear guidance backed by experience."
 }, {
   icon: Zap,
-  title: "Full Spectrum",
-  description: "From strategy to support, one partner delivers everything — no fragmented vendors or finger-pointing."
+  title: "Flexibility",
+  description: "Whether you need strategic advice, a full solution build, targeted training, or additional hands on deck, we work the way you need us to."
 }];
 export function WhyTechborSection() {
   return <section className="section-padding bg-navy relative overflow-hidden">
@@ -50,7 +50,7 @@ export function WhyTechborSection() {
           }} transition={{
             delay: 0.1
           }} className="text-3xl md:text-4xl lg:text-display-sm font-bold text-cloud-white mb-6">
-              A Different Kind of Technology Partner
+              Why Techbor
             </motion.h2>
             <motion.p initial={{
             opacity: 0,
@@ -63,7 +63,7 @@ export function WhyTechborSection() {
           }} transition={{
             delay: 0.2
           }} className="text-lg text-neutral-200 mb-8 leading-relaxed">
-              We're not an IT support company. We're not a development shop. We're your strategic technology partner,  focused on outcomes, not hours billed.
+              We have delivered technology projects for businesses of all sizes, across multiple industries. We focus on what matters: better systems, stronger teams, measurable improvements.
             </motion.p>
             <motion.div initial={{
             opacity: 0,
@@ -78,7 +78,7 @@ export function WhyTechborSection() {
           }}>
               <Button variant="hero" size="lg" asChild>
                 <Link to="/about">
-                  Learn Our Story
+                  Learn More About Us
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </Button>

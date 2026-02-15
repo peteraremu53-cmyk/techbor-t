@@ -3,7 +3,12 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import heroBg from "@/assets/hero-bg.jpg";
-const highlights = ["Strategic IT Consulting", "Digital Solutions Delivery", "Professional Training", "Resource Outsourcing"];
+const highlights = [
+  "IT Consulting",
+  "Digital Solutions Delivery",
+  "Training & Academy",
+  "Resource Outsourcing"
+];
 export function HeroSection() {
   return <section className="relative min-h-[90vh] flex items-center overflow-hidden">
       {/* Background Image */}
@@ -25,7 +30,7 @@ export function HeroSection() {
           duration: 0.6
         }}>
             <span className="inline-block px-4 py-2 rounded-full bg-tech-blue/20 text-tech-blue text-sm font-medium mb-6 border border-tech-blue/30">
-              Your Strategic Technology Partner
+              Technology Delivered Simply
             </span>
           </motion.div>
 
@@ -39,9 +44,8 @@ export function HeroSection() {
           duration: 0.6,
           delay: 0.1
         }} className="text-4xl md:text-5xl lg:text-display-lg font-bold text-cloud-white mb-6 leading-tight">
-            Technology.{" "}
-            <span className="text-tech-blue">Delivered.</span>{" "}
-            Simply.
+            Technology Services for{" "}
+            <span className="text-tech-blue">Modern Businesses</span>
           </motion.h1>
 
           <motion.p initial={{
@@ -54,7 +58,7 @@ export function HeroSection() {
           duration: 0.6,
           delay: 0.2
         }} className="text-lg md:text-xl text-neutral-200 mb-8 leading-relaxed max-w-2xl">
-            We help businesses plan, build, deploy, and scale technology through strategic consulting, digital delivery, and professional training, all as one integrated partnership.
+            Techbor helps businesses plan, build, deploy, and scale technology that drives real outcomes. We are a modern technology partner delivering strategic consulting, working solutions, professional training, and on-demand technical resources.
           </motion.p>
 
           <motion.div initial={{

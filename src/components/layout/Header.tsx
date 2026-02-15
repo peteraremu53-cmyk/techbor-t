@@ -38,12 +38,7 @@ export function Header() {
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-navy rounded-lg flex items-center justify-center">
-              <span className="text-cloud-white font-accent font-bold text-xl">T</span>
-            </div>
-            <span className="text-2xl font-heading font-bold text-navy">
-              Techbor
-            </span>
+           <img src="/techbor.svg" alt="techbor logo" className="h-8 w-auto" />
           </Link>
 
           {/* Desktop Navigation */}

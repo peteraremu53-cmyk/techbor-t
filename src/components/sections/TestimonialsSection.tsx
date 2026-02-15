@@ -3,19 +3,19 @@ import { motion } from "framer-motion";
 
 const testimonials = [
   {
-    quote: "Techbor transformed our approach to technology. They didn't just build us a system, they helped us rethink how technology could drive our business forward.",
+    quote: "Techbor helped us completely rethink our approach to technology. Their team brought clarity to our digital strategy and delivered a CRM system that has transformed how we operate. Professional, efficient, and genuinely invested in our success.",
     author: "Sarah Mitchell",
     role: "Managing Director",
     company: "Sterling Financial Services",
   },
   {
-    quote: "What sets Techbor apart is their genuine partnership approach. They invested time to understand our industry before making any recommendations.",
+    quote: "We needed technical resources quickly to support a major project. Techbor provided skilled developers who integrated seamlessly with our team and delivered exceptional work. They made scaling our capacity simple.",
     author: "James Crawford",
     role: "Chief Operating Officer",
     company: "Meridian Healthcare Group",
   },
   {
-    quote: "The knowledge transfer was exceptional. Our team is now confident managing systems that seemed impossibly complex just months ago.",
+    quote: "The training Techbor delivered for our team was practical, engaging, and immediately useful. Our staff now work more effectively with Microsoft 365, and we have seen real productivity gains.",
     author: "Emma Thompson",
     role: "IT Director",
     company: "Lighthouse Retail",
@@ -43,7 +43,7 @@ export function TestimonialsSection() {
             transition={{ delay: 0.1 }}
             className="text-3xl md:text-4xl lg:text-display-sm font-bold text-navy mb-4"
           >
-            Trusted by Industry Leaders
+            What Our Clients Say
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

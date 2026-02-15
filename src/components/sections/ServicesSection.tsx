@@ -12,30 +12,30 @@ const services = [
   {
     icon: Lightbulb,
     title: "IT Consulting",
-    description: "Strategic technology planning and advisory services to align IT with your business objectives.",
+    description: "Strategic guidance to align technology with your business goals. From system audits to cloud planning, we help you make smarter decisions.",
     href: "/services/consulting",
-    features: ["Technology Strategy", "Digital Roadmaps", "Architecture Review"],
+    features: ["Technology Strategy", "Digital Roadmaps", "Cloud & Infrastructure Planning"],
   },
   {
     icon: Code2,
-    title: "Digital Solutions",
-    description: "Custom software development and system integration to deliver measurable business outcomes.",
+    title: "Digital Solutions Delivery",
+    description: "We design, build, and deploy working solutions. Web applications, custom software, CRM deployment, automation systems built to solve your challenges.",
     href: "/services/digital-solutions",
-    features: ["Custom Development", "Cloud Solutions", "System Integration"],
+    features: ["Custom Development", "Cloud Solutions", "CRM & ERP Deployment"],
   },
   {
     icon: GraduationCap,
     title: "IT Training & Academy",
-    description: "Professional development programmes to upskill your team and build internal capabilities.",
+    description: "Upskill your team with tailored training in Microsoft 365, cloud technologies, cybersecurity, and digital tools. Practical, business-focused learning.",
     href: "/services/training",
-    features: ["Technical Training", "Leadership Development", "Certification Programmes"],
+    features: ["Microsoft 365 Training", "Cloud Training", "Security Awareness"],
   },
   {
     icon: Users,
     title: "Resource Outsourcing",
-    description: "Flexible access to skilled professionals to scale your team when you need it most.",
+    description: "Access skilled developers, IT consultants, project managers, and engineers on demand. Scale your technical capacity without the overhead.",
     href: "/services/outsourcing",
-    features: ["Staff Augmentation", "Managed Teams", "Project-Based Resourcing"],
+    features: ["Contract Developers", "IT Consultants", "Project Managers"],
   },
 ];
 
@@ -60,7 +60,7 @@ export function ServicesSection() {
             transition={{ delay: 0.1 }}
             className="text-3xl md:text-4xl lg:text-display-sm font-bold text-navy mb-4"
           >
-            Full-Spectrum Technology Partnership
+            What We Do
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -69,8 +69,8 @@ export function ServicesSection() {
             transition={{ delay: 0.2 }}
             className="text-lg text-neutral-gray"
           >
-            Unlike fragmented IT vendors, we deliver consulting, development, training, 
-            and resourcing as one integrated partnership.
+            Techbor helps businesses plan, build, deploy, and scale technology through strategic consulting, 
+            digital delivery, and professional training, all as one integrated partnership.
           </motion.p>
         </div>
 

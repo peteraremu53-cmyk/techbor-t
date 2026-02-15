@@ -5,31 +5,31 @@ const steps = [
   {
     icon: Search,
     title: "Consult",
-    description: "We start by understanding your business, challenges, and goals to define the right technology strategy.",
+    description: "We listen, assess, and define what success looks like for your business.",
     color: "bg-tech-blue",
   },
   {
     icon: Hammer,
     title: "Build",
-    description: "Our experts design and develop solutions tailored to your specific requirements and industry context.",
+    description: "We create solutions tailored to your needs, whether that is a roadmap, a system, or a strategy.",
     color: "bg-navy",
   },
   {
     icon: Rocket,
     title: "Deploy",
-    description: "We implement solutions with minimal disruption, ensuring smooth integration with your existing systems.",
+    description: "We implement and integrate technology smoothly into your operations.",
     color: "bg-tech-blue",
   },
   {
     icon: GraduationCap,
     title: "Train",
-    description: "We transfer knowledge to your team, building internal capabilities and reducing long-term dependency.",
+    description: "We ensure your people are confident using new systems and tools.",
     color: "bg-navy",
   },
   {
     icon: Headphones,
     title: "Support",
-    description: "Ongoing partnership to maintain, optimise, and evolve your technology as your business grows.",
+    description: "We stay with you, providing ongoing guidance and technical expertise as you grow.",
     color: "bg-accent-green",
   },
 ];
@@ -55,7 +55,7 @@ export function ProcessSection() {
             transition={{ delay: 0.1 }}
             className="text-3xl md:text-4xl lg:text-display-sm font-bold text-navy mb-4"
           >
-            Strategy to Execution, End-to-End
+            How We Work
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -64,8 +64,7 @@ export function ProcessSection() {
             transition={{ delay: 0.2 }}
             className="text-lg text-neutral-gray"
           >
-            A proven methodology that ensures every technology initiative delivers 
-            real business value.
+            Our approach is straightforward and focused on outcomes.
           </motion.p>
         </div>
 
